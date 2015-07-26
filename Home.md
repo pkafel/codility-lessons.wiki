@@ -1,0 +1,3 @@
+Links:
+* Tape Equilibrium [result] (https://codility.com/demo/results/demoKDRU4Y-DMX/)
+* FrogJmp ...
